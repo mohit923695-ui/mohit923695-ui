@@ -36,26 +36,41 @@
 <td align="center" width="33%" valign="top">
 
 <br>
+        💻 SOFTWARE ENGINEER                                    🤖 AI ENGINEER 
 
-### 💻 SOFTWARE ENGINEERING
-
-⚙️ C++ → 📊 DSA → 🌐 Full Stack → 🏗️ System Design
-
-### 🤖 AI ENGINEERING
-
-🧬 ML → 🧠 Deep Learning  
-💬 NLP → Transformers  
-🤖 LLMs
-
-📚 RAG → 🎛️ Fine-Tuning  
-🤖 AI Agents → 🕸️ Agentic AI  
-🤖 AI System Builder
-
-### ☁️ CLOUD & DEVOPS
-
-🚀 Deployment → ☁️ Cloud → 🔄 CI/CD
-
----
+        🐍 Programming                               🐍 Python + AI
+              ↓                                           ↓
+        🧩 DSA + C++                                  📐 AI Math
+              ↓                                           ↓
+        🌐 Web Development                            📊 Machine Learning
+              ↓                                           ↓
+        ☕ Java + Enterprise                          🧠 Deep Learning
+              ↓                                           ↓
+        🏗️ System Design                              📝 NLP + Transformers
+              ↓                                           ↓
+        ☁️ Cloud + DevOps                             🤖 LLM Engineering
+              ↓                                           ↓
+        ⚙️ Scalable Systems                            🔧 Fine-Tuning
+              ↓                                           ↓
+        🧠 Software Engineering                        📚 RAG
+              ↓                                           ↓
+              ╲                                      🛠️ AI Agents
+               ╲                                         ↓
+                ╲                                    🔄 Agentic AI
+                 ╲                                       ↓
+                  ╲                              ⚡ LLM Infrastructure
+                   ╲                                    ↓
+                    ╲                              🚀 AI Deployment
+                     ╲                                  ↓
+                      ╲                             🛡️ AI Security
+                       ╲                                ↓
+                        ╲_______________________________/
+                                        ↓
+                           🧠 AI SOFTWARE ENGINEER
+                                        ↓
+                         ⚡ Build • Integrate • Deploy
+<br>
+<hr>
 
 ## 📚 Currently Learning
 
