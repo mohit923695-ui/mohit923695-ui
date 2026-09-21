@@ -20,61 +20,6 @@
 
 </div>
 
-<!-- ══════════════════════════════════════════════════════════ -->
-<!--                     3D ABOUT ME SECTION                   -->
-<!-- ══════════════════════════════════════════════════════════ -->
-
-## ⚡ About Me
-
-<div align="center">
-
-<table>
-<tr>
-<td valign="top" width="50%">
-
-<br>
-
-<table>
-<tr><td align="center">🎓</td><td><strong>B.Tech Computer Science Engineering Student</strong></td></tr>
-<tr><td align="center">🇮🇳</td><td><strong>Based in India</strong></td></tr>
-<tr><td align="center">🤖</td><td><strong>AI + Software Engineer</strong></td></tr>
-<tr><td align="center">🐍</td><td><strong>Python Developer</strong></td></tr>
-<tr><td align="center">⚙️</td><td><strong>MERN Full stack</strong></td></tr>
-<tr><td align="center">📊</td><td><strong>C++ & DSA</strong></td></tr>
-<tr><td align="center">🌍</td><td><strong>Ethical Hacking Enthusiast</strong></td></tr>
-</table>
-
-<br>
-
-</td>
-<td valign="top" width="50%">
-
-<br>
-
-> 🎯 **Career Vision:**
-> *"Building high-performance, intelligent software systems with AI models, core engineering fundamentals, and robust security."*
->
-> 
-> <br>
-**Building real-world software with modern AI Tools**
-> <br>
-
-
-</td>
-</tr>
-</table>
-
-</div>
-
----
-
-
-
-
-<!-- ══════════════════════════════════════════════════════════ -->
-<!--                   3D TECH STACK & TOOLS                   -->
-<!-- ══════════════════════════════════════════════════════════ -->
-
 ## 💻 Tech Stack & Ecosystem
 
 <div align="center">
@@ -92,6 +37,34 @@
 
 <br>
 
+### 💻 SOFTWARE ENGINEERING
+
+⚙️ C++ → 📊 DSA → 🌐 Full Stack → 🏗️ System Design
+
+### 🤖 AI ENGINEERING
+
+🧬 ML → 🧠 Deep Learning  
+💬 NLP → Transformers  
+🤖 LLMs
+
+📚 RAG → 🎛️ Fine-Tuning  
+🤖 AI Agents → 🕸️ Agentic AI  
+🤖 AI System Builder
+
+### ☁️ CLOUD & DEVOPS
+
+🚀 Deployment → ☁️ Cloud → 🔄 CI/CD
+
+---
+
+## 📚 Currently Learning
+
+⚡ JavaScript  
+⚛️ React  
+🟢 Node.js  
+🧠 C++ & DSA  
+🤖 AI & LLMs  
+🐙 Git & GitHub
 <!-- ══════════════════════════════════════════════════════════ -->
 <!--             🔥 PRO TOP-LEVEL GITHUB ANALYTICS DASHBOARD    -->
 <!-- ══════════════════════════════════════════════════════════ -->
@@ -128,13 +101,3 @@
 </div>
 
 ---
-
-<!-- ══════════════════════════════════════════════════════════ -->
-<!--                        3D FOOTER                          -->
-<!-- ══════════════════════════════════════════════════════════ -->
-
-<div align="center">
-
-![3D Footer](https://capsule-render.vercel.app/api?type=venom&color=gradient&customColorList=0,2,10,20,30&height=130&section=footer&text=Code.%20Learn.%20Build.%20Repeat.&fontSize=24&fontColor=00f5ff&fontAlignY=65&animation=fadeIn&stroke=ff007f&strokeWidth=3)
-
-</div>
