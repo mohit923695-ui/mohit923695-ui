@@ -74,7 +74,6 @@
 
 ## 📚 Currently Learning
 
-⚡ JavaScript  
 ⚛️ React  
 🟢 Node.js  
 🧠 C++ & DSA  
